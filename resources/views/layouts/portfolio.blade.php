@@ -27,5 +27,10 @@
     </main>
 
     <script src="{{ asset('js/portfolio.js') }}"></script>
+    <head>
+  <link rel="stylesheet" href="{{ asset('css/portfolio.css') }}">
+  @yield('styles')
+</head>
+
 </body>
 </html>
